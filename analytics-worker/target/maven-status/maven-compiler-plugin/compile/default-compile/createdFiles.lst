@@ -1,0 +1,5 @@
+com\swiftpay\analytics\model\VolumeMetrics.class
+com\swiftpay\analytics\AnalyticsWorkerApplication.class
+com\swiftpay\analytics\controller\AnalyticsController.class
+com\swiftpay\analytics\kafka\PaymentCompletedConsumer.class
+com\swiftpay\analytics\repository\VolumeMetricsRepository.class

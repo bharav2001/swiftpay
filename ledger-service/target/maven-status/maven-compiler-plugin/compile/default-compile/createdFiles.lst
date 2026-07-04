@@ -1,0 +1,10 @@
+com\swiftpay\ledger\repository\AccountRepository.class
+com\swiftpay\ledger\LedgerServiceApplication.class
+com\swiftpay\ledger\controller\LedgerController.class
+com\swiftpay\ledger\kafka\PaymentInitiatedConsumer.class
+com\swiftpay\ledger\service\LedgerService.class
+com\swiftpay\ledger\model\LedgerEntry.class
+com\swiftpay\ledger\repository\LedgerEntryRepository.class
+com\swiftpay\ledger\model\Account.class
+com\swiftpay\ledger\config\KafkaConsumerConfig.class
+com\swiftpay\ledger\kafka\LedgerEventProducer.class
